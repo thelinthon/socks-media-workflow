@@ -1,0 +1,46 @@
+{
+  "plan": {
+    "sheet": "Flowchart",
+    "header_row": 1,
+    "columns": {
+      "campaign": "campaign",
+      "platform": "platform",
+      "market": "market",
+      "objective": "objective",
+      "buying_type": "buying_type",
+      "flight": "flight",
+      "start": "start",
+      "end": "end",
+      "currency": "currency",
+      "budget": "budget",
+      "kpi": "kpi",
+      "plan_version": "plan_version",
+      "kpi_target": "kpi_target"
+    }
+  },
+  "actual": {
+    "sheet": "Actual",
+    "header_row": 1,
+    "columns": {
+      "campaign": "campaign",
+      "platform": "platform",
+      "market": "market",
+      "objective": "objective",
+      "buying_type": "buying_type",
+      "flight": "flight",
+      "start": "start",
+      "end": "end",
+      "currency": "currency",
+      "budget": "budget",
+      "kpi": "kpi",
+      "delivery_id": "delivery_id",
+      "actual_date": "actual_date",
+      "cutoff": "cutoff",
+      "spend": "spend",
+      "impressions": "impressions",
+      "clicks": "clicks",
+      "views": "views",
+      "cpc": "cpc"
+    }
+  }
+}
