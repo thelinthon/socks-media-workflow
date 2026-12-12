@@ -16,3 +16,14 @@ class ProductTests(unittest.TestCase):
         self.assertEqual(update(p,{"pool":100})["profile"]["audience"],"DEMO")
     def test_consent(self):
         self.assertEqual(suggest("reach")["status"],"needs_confirmation")
+
+    def test_optimizer(self):
+        c=dict(channel="A",pool=1000,audience="DEMO",geography="TW",period="Jan",pool_source="synthetic",pool_date="2026-01-01",planner_confirmed=True,budget=10,cpm=100,frequency=2)
+        r=run("optimize",{"candidates":[[c],[{**c,"cpm":50}]]})
+        self.assertEqual(r["result"]["best_index"],1)
+    def test_formula_upload(self):
+        from openpyxl import Workbook
+        w=Workbook();w.active["A1"]="=B1";b=io.BytesIO();w.save(b)
+        r=run("formula",{},{"workbook":("demo.xlsx",b.getvalue())})
+        self.assertEqual(r["status"],"blocked")
+        self.assertIn("CACHE_MISSING",r["result"][0]["findings"])
