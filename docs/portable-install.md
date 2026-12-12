@@ -1,0 +1,2 @@
+# Developer preview
+Clone develop/v0.4, create a Python virtual environment, install pip install -e ".[mcp]" and run python -m socks_qc.mcp_server. Configure a compatible local stdio MCP host with the absolute virtual environment Python executable and arguments ["-m","socks_qc.mcp_server"]. No API key needed. This is a prototype, not a verified installation guide for any specific host. Skill-only users may load SKILL.md and relevant references where supported. No automatic file transfer; normalized JSON only. Do not expose this server remotely.
