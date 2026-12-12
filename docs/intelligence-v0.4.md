@@ -1,0 +1,5 @@
+# Sprint 05–07
+Static XLSX formula references, missing/error cache, repeated exact references and optional expected sheet checks. No formula evaluation, overlapping-range detection, full dependency graph or cache freshness proof. All formula records blocked pending verification.
+Performance: weighted ratios from summed numerators/denominators; linear inclusive-day pacing, forecast, remaining budget, KPI achievement and YoY. Inputs must be verified, compatible and nonoverlapping; no daily allocation curve, pause handling, attribution or tax normalization. Cost KPI achievement uses target/actual; volume uses actual/target.
+PPTX: extract top-level text and table cells; compare explicitly mapped numeric claims with verified evidence, period, campaign, unit and metric. No automatic claim extraction, chart OCR, grouped shapes or LLM causality analysis. Causal claims flagged for review.
+Workbook reconciliation persists results to local SQLite with --db. No real customer data. XLSB binary fixture remains unavailable; do not claim validation.
