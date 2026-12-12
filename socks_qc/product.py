@@ -7,8 +7,9 @@ from .formulas import inspect
 from .findings import extract,verify_claims
 from .scenarios import scenario,incremental,curve_pacing
 from .storage import save_result
+from .optimizer import optimize
 
-EXTRA={"workbook":("plan","actual"),"formula":("workbook",),"ppt":("deck",),"claims":(),"scenario":(),"incremental":(),"curve":()}
+EXTRA={"workbook":("plan","actual"),"formula":("workbook",),"ppt":("deck",),"claims":(),"scenario":(),"incremental":(),"curve":(),"optimize":()}
 def run(task,args,uploads=None,db=None):
     if task not in EXTRA:
         return dispatch(task,args,db)
@@ -28,7 +29,7 @@ def run(task,args,uploads=None,db=None):
                 result=reconcile(read_table(paths["plan"],args["plan"]),read_table(paths["actual"],args["actual"]))
             elif task=="formula": result=inspect(paths["workbook"],args.get("expected_sheets"))
             elif task=="ppt": result=extract(paths["deck"])
-            else: result={"claims":verify_claims,"scenario":scenario,"incremental":incremental,"curve":curve_pacing}[task](**args)
+            else: result={"claims":verify_claims,"scenario":scenario,"incremental":incremental,"curve":curve_pacing,"optimize":optimize}[task](**args)
         status="blocked" if isinstance(result,list) and any(x.get("status")=="blocked" for x in result) else "needs_review"
         payload={"status":status,"task":task,"result":result}
         if db is not None: payload["job_id"]=save_result(db,[payload])["job_id"]
