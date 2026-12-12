@@ -1,0 +1,27 @@
+[
+  {
+    "campaign": "DEMO",
+    "plan_campaign": "DEMO",
+    "delivery_id": "demo-1",
+    "plan_source": "synthetic plan row 1",
+    "actual_source": "synthetic export row 1",
+    "plan_version": "v1",
+    "currency": "TWD",
+    "plan_currency": "TWD",
+    "start": "2026-01-01",
+    "end": "2026-01-31",
+    "actual_date": "2026-01-02",
+    "cutoff": "2026-01-03",
+    "budget": 1000,
+    "plan_budget": 1000,
+    "spend": 100,
+    "impressions": 10000,
+    "clicks": 100,
+    "views": 500,
+    "cpm": 10,
+    "cpc": 1,
+    "cpv": 0.2,
+    "ctr": 0.01,
+    "vtr": 0.05
+  }
+]
