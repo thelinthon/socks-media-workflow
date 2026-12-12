@@ -1,0 +1,6 @@
+# Socks v0.4 — PRD
+Status: development alpha, not released.
+Goal: independently run read-only media report QC without ChatGPT. User: media planner. Input: explicitly authorized normalized JSON rows with approved plan and platform actual evidence. Output: per-row findings, blocked status, provenance and durable job history. No external sends, campaign edits, financial signoff or source repair.
+P0: CLI, deterministic KPI checks, dates, plan identity, duplicates, SQLite persistence, synthetic tests. P1: native workbook mappings, cross-sheet formula lineage, narrative checks, scheduling, connectors. P2: team auth, tenant isolation and dashboard.
+Acceptance: all synthetic tests pass; duplicate and invalid rows blocked; unaffected rows retained; no network access or client data in tests; human review before release. Pilot target: zero missed seeded material errors and measure time saved against manual QC (not yet measured).
+Backlog: issues #1–#6. Original skill and references remain unchanged.
