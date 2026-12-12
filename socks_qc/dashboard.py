@@ -1,7 +1,7 @@
 """Local-only Streamlit prototype. No external API or automatic execution."""
 import json
 import streamlit as st
-from .agent import dispatch,TOOLS
+from socks_qc.agent import dispatch,TOOLS
 st.title("Socks Media Intelligence — local alpha")
 st.caption("Synthetic data only. No production authorization.")
 task=st.selectbox("Task",list(TOOLS))
